@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/davidosherdiagnostica-israel-drugs-mcp-server-badge.png)](https://mseep.ai/app/davidosherdiagnostica-israel-drugs-mcp-server)
+
 # 🏥 Israel Drugs MCP Server
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
